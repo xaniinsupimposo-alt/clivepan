@@ -4,272 +4,419 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow">
-<title>Clivepan — Clínica Veterinária desde 1990 em Ananindeua e Belém</title>
-<meta name="description" content="Prévia não oficial. Clivepan Clínica Veterinária de Pequenos Animais: mais de 35 anos de experiência em Ananindeua (Cidade Nova) e Belém (Telégrafo).">
+<title>Clivepan — Clínica Veterinária em Belém e Ananindeua desde 1990</title>
+<meta name="description" content="Prévia não oficial. Clínica Veterinária Clivepan: mais de 35 anos cuidando de cães e gatos em duas unidades (Cidade Nova e Telégrafo), Plano Pet e Taxi Pet.">
+<meta name="theme-color" content="#E63946">
 <meta property="og:title" content="Clivepan — Clínica Veterinária desde 1990">
-<meta property="og:description" content="Consultas, exames digitais, vacinação, banho e tosa, Plano Pet e Taxi Pet em Ananindeua e Belém.">
+<meta property="og:description" content="Mais de 30 mil pets atendidos em Belém e Ananindeua. Consultas, vacinas, exames digitais, banho e tosa, petshop, Plano Pet e Taxi Pet.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://xaniinsupimposo-alt.github.io/clivepan/">
 <link rel="icon" href="assets/logo-clivepan.png" type="image/png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
   :root{
-    --cream:#FBF7F0;
-    --cream-2:#F3ECE0;
+    --peach:#FFF7EE;
+    --peach-2:#FFE9D6;
+    --red:#E2363E;
+    --red-dark:#BA232B;
+    --yellow:#FFCA3A;
+    --cocoa:#2B1814;
+    --cocoa-soft:#5E443E;
     --white:#FFFFFF;
-    --red:#C83232;
-    --red-dark:#A12222;
-    --amber:#E2A525;
-    --forest:#1E4D3B;
-    --ink:#221B18;
-    --muted:#5F554E;
-    --line:#E6DDD0;
-    --serif:"Newsreader",Georgia,serif;
-    --sans:"DM Sans",system-ui,sans-serif;
+    --display:"Fredoka", system-ui, sans-serif;
+    --body:"Nunito", system-ui, sans-serif;
+    --pad:clamp(16px, 4vw, 48px);
   }
-  *{box-sizing:border-box;margin:0;padding:0}
-  html,body{background:var(--cream);color:var(--ink);font-family:var(--sans);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+  *{box-sizing:border-box}
+  html{background:var(--peach);scroll-behavior:auto}
+  html.lenis,html.lenis body{height:auto}
+  .lenis.lenis-smooth{scroll-behavior:auto !important}
+  body{
+    margin:0;background:var(--peach);color:var(--cocoa);
+    font-family:var(--body);font-size:16px;line-height:1.6;
+    -webkit-font-smoothing:antialiased;overflow-x:hidden;
+  }
   img{display:block;max-width:100%}
   a{color:inherit;text-decoration:none}
-  .wrap{width:min(1180px,90vw);margin:0 auto}
+  h1,h2,h3,p{margin:0}
+  .wrap{width:min(1260px, 100% - 2*var(--pad));margin-inline:auto}
 
-  header{position:sticky;top:0;z-index:40;background:rgba(251,247,240,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-  .nav{display:flex;align-items:center;justify-content:space-between;height:78px;gap:16px}
-  .brand{display:flex;align-items:center;gap:12px}
-  .brand img{width:46px;height:46px;object-fit:contain}
-  .brand-info strong{display:block;font-family:var(--serif);font-size:21px;color:var(--red);letter-spacing:-.01em;line-height:1}
-  .brand-info span{font-size:12px;color:var(--muted);font-weight:500}
-  .nav-links{display:flex;gap:26px;font-size:14px;font-weight:500;color:var(--muted)}
-  .nav-links a:hover{color:var(--red)}
-  .btn-main{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--red);color:#fff;padding:13px 22px;border-radius:14px;font-size:14px;font-weight:600;transition:transform .2s,background .2s}
-  .btn-main:hover{background:var(--red-dark);transform:translateY(-1px)}
+  /* Floating Pill Header */
+  header{
+    position:sticky;top:14px;z-index:45;padding:0 var(--pad);
+  }
+  .pill-nav{
+    width:min(1260px, 100%);margin-inline:auto;
+    background:rgba(255,255,255,.95);backdrop-filter:blur(10px);
+    border:2px solid rgba(43,24,20,.08);border-radius:999px;
+    padding:10px 14px 10px 16px;
+    display:flex;align-items:center;justify-content:space-between;gap:16px;
+    box-shadow:0 10px 30px rgba(43,24,20,.07);
+  }
+  .brand{display:flex;align-items:center;gap:10px}
+  .brand img{width:42px;height:42px;border-radius:50%;object-fit:cover}
+  .brand strong{font-family:var(--display);font-size:20px;color:var(--red);letter-spacing:.01em;line-height:1}
+  .brand span{display:block;font-size:11.5px;font-weight:700;color:var(--cocoa-soft)}
+  nav{display:flex;gap:24px;font-weight:700;font-size:14.5px;color:var(--cocoa)}
+  nav a:hover{color:var(--red)}
+  .btn-paw{
+    display:inline-flex;align-items:center;gap:9px;
+    background:var(--red);color:#fff;font-family:var(--display);font-weight:600;
+    font-size:15px;padding:12px 22px;border-radius:999px;
+    box-shadow:0 6px 0 var(--red-dark);
+    transition:transform .2s cubic-bezier(.34,1.56,.64,1),box-shadow .2s ease;
+  }
+  .btn-paw:hover{transform:translateY(-2px);box-shadow:0 8px 0 var(--red-dark)}
+  .btn-paw:active{transform:translateY(2px);box-shadow:0 3px 0 var(--red-dark)}
+  .btn-yellow{
+    background:var(--yellow);color:var(--cocoa);
+    box-shadow:0 6px 0 #D99F00;
+  }
+  .btn-yellow:hover{box-shadow:0 8px 0 #D99F00}
 
-  /* Hero */
-  .hero{padding:clamp(38px,5.5vw,72px) 0 clamp(48px,6vw,84px)}
-  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(28px,5vw,56px);align-items:center}
-  .pill{display:inline-flex;align-items:center;gap:8px;background:#FFF3D6;color:#7B5305;border:1px solid #F0D48C;padding:7px 14px;border-radius:999px;font-size:12.5px;font-weight:600;margin-bottom:20px}
-  h1{font-family:var(--serif);font-size:clamp(36px,4.8vw,60px);line-height:1.06;color:var(--ink);font-weight:500;letter-spacing:-.02em;margin-bottom:18px}
-  h1 em{font-style:italic;color:var(--red)}
-  .hero-lead{font-size:clamp(16px,1.35vw,18px);line-height:1.65;color:var(--muted);max-width:52ch;margin-bottom:28px}
-  .hero-cta-row{display:flex;flex-wrap:wrap;align-items:center;gap:18px;margin-bottom:32px}
-  .btn-lg{padding:16px 28px;font-size:15.5px;box-shadow:0 12px 28px rgba(200,50,50,.22)}
-  .phone-stack small{display:block;font-size:12px;color:var(--muted)}
-  .phone-stack strong{font-size:15px;color:var(--ink)}
-  .trust-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;padding-top:22px;border-top:1px solid var(--line)}
-  .trust-strip b{display:block;font-family:var(--serif);font-size:26px;color:var(--forest)}
-  .trust-strip span{font-size:12.5px;color:var(--muted)}
+  /* Playful-Organic Red Hero Canvas */
+  .hero-outer{padding:24px var(--pad) 0}
+  .hero-canvas{
+    width:min(1260px, 100%);margin-inline:auto;
+    background:var(--red);color:#fff;
+    border-radius:40px;padding:clamp(32px, 5vw, 64px);
+    position:relative;overflow:hidden;
+    box-shadow:0 24px 60px rgba(226,54,62,.18);
+  }
+  .hero-blob{
+    position:absolute;right:-90px;top:-90px;width:440px;height:440px;
+    background:radial-gradient(circle, rgba(255,202,58,.28) 0%, rgba(255,202,58,0) 70%);
+    border-radius:50%;pointer-events:none;
+  }
+  .hero-grid{
+    display:grid;grid-template-columns:minmax(0, 1.1fr) minmax(0, .9fr);
+    gap:clamp(28px, 4vw, 56px);align-items:center;position:relative;z-index:2;
+  }
+  .hero-badge{
+    display:inline-flex;align-items:center;gap:8px;
+    background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);
+    padding:7px 16px;border-radius:999px;font-weight:800;font-size:13px;
+    letter-spacing:.02em;margin-bottom:20px;
+  }
+  .hero-canvas h1{
+    font-family:var(--display);font-weight:700;
+    font-size:clamp(38px, 5.2vw, 66px);line-height:1.04;letter-spacing:-.01em;
+  }
+  .hero-canvas h1 span{color:var(--yellow)}
+  .hero-sub{font-size:17px;color:rgba(255,255,255,.92);margin-top:18px;max-width:46ch;font-weight:600}
+  .hero-actions{display:flex;flex-wrap:wrap;align-items:center;gap:16px;margin-top:28px}
+  .hero-0800{
+    background:rgba(43,24,20,.22);padding:10px 18px;border-radius:999px;
+    font-weight:800;font-size:14px;color:#fff;
+  }
+  .hero-collage{
+    position:relative;display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:center;
+  }
+  .photo-pill{
+    border-radius:28px;overflow:hidden;border:4px solid rgba(255,255,255,.92);
+    box-shadow:0 16px 36px rgba(43,24,20,.22);background:#fff;
+  }
+  .photo-pill img{width:100%;height:100%;object-fit:cover}
+  .photo-main{grid-column:1 / -1;aspect-ratio:16/10;transform:rotate(-1.2deg)}
+  .photo-sub-1{aspect-ratio:4/3;transform:rotate(1.6deg)}
+  .photo-sub-2{
+    background:var(--yellow);color:var(--cocoa);border-radius:28px;padding:18px;
+    display:flex;flex-direction:column;justify-content:center;gap:4px;
+    transform:rotate(-1.5deg);box-shadow:0 14px 28px rgba(43,24,20,.16);
+  }
+  .photo-sub-2 strong{font-family:var(--display);font-size:32px;line-height:1}
+  .photo-sub-2 span{font-size:13px;font-weight:800;line-height:1.25}
 
-  .hero-media{position:relative}
-  .photo-stage{border-radius:28px;overflow:hidden;border:6px solid var(--white);box-shadow:0 24px 54px rgba(34,27,24,.12);aspect-ratio:4/3.4;position:relative}
-  .photo-stage img{width:100%;height:116%;object-fit:cover;position:relative;top:-8%}
-  .badge-real{position:absolute;bottom:14px;right:14px;background:rgba(30,77,59,.88);color:#fff;font-size:11.5px;padding:6px 12px;border-radius:999px;font-weight:500}
+  /* Marquee Ribbon */
+  .marquee-wrap{
+    margin-top:34px;background:var(--yellow);color:var(--cocoa);
+    padding:14px 0;overflow:hidden;border-top:2px solid var(--cocoa);border-bottom:2px solid var(--cocoa);
+  }
+  .marquee-track{
+    display:flex;gap:36px;width:max-content;font-family:var(--display);
+    font-weight:600;font-size:18px;letter-spacing:.02em;
+    animation:cliveMarquee 26s linear infinite;
+  }
+  @keyframes cliveMarquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 
-  /* Units Bar */
-  .units{padding:0 0 clamp(44px,5vw,72px)}
-  .units-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
-  .unit-card{background:var(--white);border:1px solid var(--line);border-radius:22px;padding:26px 28px;display:flex;flex-direction:column;gap:8px}
-  .unit-card small{font-size:11.5px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--red)}
-  .unit-card h3{font-family:var(--serif);font-size:23px;color:var(--ink)}
-  .unit-card p{font-size:14.5px;color:var(--muted);line-height:1.55}
+  /* Bento Grid of Services & Differentials */
+  .sec{padding:clamp(56px, 8vw, 96px) 0}
+  .sec-head{max-width:680px;margin-bottom:clamp(28px, 4vw, 44px)}
+  .kicker{
+    display:inline-block;background:var(--peach-2);color:var(--red-dark);
+    font-weight:800;font-size:12.5px;text-transform:uppercase;letter-spacing:.08em;
+    padding:6px 14px;border-radius:999px;margin-bottom:12px;
+  }
+  .sec-head h2{
+    font-family:var(--display);font-weight:700;
+    font-size:clamp(32px, 4.4vw, 50px);line-height:1.08;color:var(--cocoa);
+  }
+  .sec-head p{font-size:16.5px;color:var(--cocoa-soft);margin-top:10px;font-weight:600}
 
-  section.pad{padding:clamp(54px,6.5vw,90px) 0}
-  .sec-tag{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.09em;color:var(--forest);display:block;margin-bottom:10px}
-  h2{font-family:var(--serif);font-size:clamp(28px,3.6vw,44px);line-height:1.12;color:var(--ink);font-weight:500;letter-spacing:-.015em;margin-bottom:14px}
-  .sec-desc{max-width:56ch;color:var(--muted);font-size:15.5px;line-height:1.65;margin-bottom:36px}
+  .bento{
+    display:grid;grid-template-columns:repeat(12, 1fr);gap:18px;
+  }
+  .b-card{
+    background:var(--white);border-radius:30px;padding:28px;
+    border:2px solid rgba(43,24,20,.07);
+    box-shadow:0 10px 26px rgba(43,24,20,.04);
+    transition:transform .28s cubic-bezier(.34,1.56,.64,1);
+    display:flex;flex-direction:column;justify-content:space-between;gap:12px;
+  }
+  .b-card:hover{transform:translateY(-5px)}
+  .b-card h3{font-family:var(--display);font-size:23px;font-weight:600;line-height:1.15}
+  .b-card p{font-size:15px;color:var(--cocoa-soft);font-weight:600}
+  .b-tag{
+    align-self:flex-start;font-size:11.5px;font-weight:800;text-transform:uppercase;
+    letter-spacing:.06em;padding:5px 12px;border-radius:999px;background:var(--peach);color:var(--red-dark);
+  }
+  .span-4{grid-column:span 4}
+  .span-5{grid-column:span 5}
+  .span-6{grid-column:span 6}
+  .span-7{grid-column:span 7}
+  .b-yellow{background:var(--yellow);border-color:var(--cocoa)}
+  .b-yellow p{color:var(--cocoa)}
+  .b-yellow .b-tag{background:var(--cocoa);color:#fff}
+  .b-red{background:var(--red);color:#fff;border-color:var(--red-dark)}
+  .b-red p{color:rgba(255,255,255,.92)}
+  .b-red .b-tag{background:var(--yellow);color:var(--cocoa)}
+  .b-cocoa{background:var(--cocoa);color:#fff}
+  .b-cocoa p{color:rgba(255,255,255,.82)}
+  .b-cocoa .b-tag{background:rgba(255,255,255,.16);color:var(--yellow)}
 
-  /* Services */
-  .srv-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-  .srv{background:var(--white);border:1px solid var(--line);border-radius:20px;padding:26px;transition:transform .25s,border-color .25s}
-  .srv:hover{transform:translateY(-3px);border-color:var(--red)}
-  .srv h3{font-family:var(--serif);font-size:22px;color:var(--ink);margin-bottom:8px}
-  .srv p{font-size:14px;line-height:1.6;color:var(--muted)}
+  /* Real Photos Gallery Strip */
+  .gallery-sec{background:var(--peach-2);padding:clamp(56px, 7vw, 88px) 0;border-radius:44px;margin:0 var(--pad)}
+  .gal-grid{display:grid;grid-template-columns:repeat(4, 1fr);gap:16px;margin-top:28px}
+  .gal-card{
+    background:#fff;padding:10px;border-radius:26px;
+    box-shadow:0 12px 24px rgba(43,24,20,.08);
+    transition:transform .3s cubic-bezier(.34,1.56,.64,1);
+  }
+  .gal-card:nth-child(odd){transform:rotate(-1deg)}
+  .gal-card:nth-child(even){transform:rotate(1deg)}
+  .gal-card:hover{transform:rotate(0) scale(1.03)}
+  .gal-card img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:18px}
 
-  /* Programs */
-  .prog-band{background:var(--forest);color:#FBF7F0;border-radius:30px;padding:clamp(30px,5vw,60px)}
-  .prog-band .sec-tag{color:var(--amber)}
-  .prog-band h2{color:#fff;max-width:22ch}
-  .prog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:32px}
-  .prog{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:20px;padding:24px}
-  .prog span{display:inline-block;font-size:11.5px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--amber);margin-bottom:10px}
-  .prog h3{font-family:var(--serif);font-size:22px;color:#fff;margin-bottom:10px}
-  .prog p{font-size:14px;line-height:1.6;color:rgba(251,247,240,.84)}
+  /* 2 Units Section */
+  .units-grid{display:grid;grid-template-columns:repeat(2, 1fr);gap:22px}
+  .unit-card{
+    background:#fff;border-radius:32px;padding:32px;
+    border:2px solid rgba(43,24,20,.08);
+    display:flex;flex-direction:column;gap:12px;
+  }
+  .unit-card h3{font-family:var(--display);font-size:28px;color:var(--red)}
+  .unit-card p{font-size:15.5px;color:var(--cocoa-soft);font-weight:600}
+  .cta-banner{
+    margin-top:26px;background:var(--cocoa);color:#fff;border-radius:34px;
+    padding:clamp(28px, 4vw, 48px);
+    display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px;
+  }
+  .cta-banner h3{font-family:var(--display);font-size:clamp(26px, 3.2vw, 38px);line-height:1.1}
+  .cta-banner p{color:rgba(255,255,255,.84);margin-top:6px;font-weight:600}
 
-  /* Real Gallery */
-  .gal-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-  .gal-item{border-radius:20px;overflow:hidden;border:4px solid var(--white);box-shadow:0 12px 28px rgba(34,27,24,.08);aspect-ratio:1/1}
-  .gal-item img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease}
-  .gal-item:hover img{transform:scale(1.04)}
+  footer{padding:32px 0;color:var(--cocoa-soft);font-size:13px;font-weight:700}
+  .foot-row{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 
-  /* Final CTA */
-  .cta-box{background:var(--cream-2);border:1px solid var(--line);border-radius:28px;padding:clamp(32px,5vw,56px);display:flex;justify-content:space-between;align-items:center;gap:28px;flex-wrap:wrap}
-  .cta-box p{max-width:48ch;color:var(--muted);font-size:15.5px;line-height:1.6}
+  /* Mobile Sticky WhatsApp Bar */
+  .sticky-wa{
+    display:none;position:fixed;left:16px;right:16px;bottom:16px;z-index:50;
+    transform:translateY(120%);opacity:0;pointer-events:none;
+    transition:transform .35s cubic-bezier(.34,1.56,.64,1),opacity .25s ease;
+  }
+  .sticky-wa.show{transform:translateY(0);opacity:1;pointer-events:auto}
+  .sticky-wa a{
+    display:flex;justify-content:center;align-items:center;
+    background:var(--red);color:#fff;font-family:var(--display);font-weight:600;
+    padding:15px 20px;border-radius:999px;font-size:15px;
+    box-shadow:0 10px 28px rgba(226,54,62,.35);
+  }
 
-  footer{padding:36px 0 92px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
-  .foot-row{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;align-items:center}
-  .preview-note{font-size:11.5px;background:var(--cream-2);padding:6px 12px;border-radius:8px}
-
-  .sticky-wa{position:fixed;left:16px;right:16px;bottom:16px;z-index:50;display:none;transform:translateY(calc(100% + 36px));transition:transform .3s ease}
-  .sticky-wa.is-visible{transform:translateY(0)}
-  .sticky-wa a{display:flex;align-items:center;justify-content:center;background:var(--red);color:#fff;padding:15px 20px;border-radius:14px;font-weight:700;font-size:15px;box-shadow:0 12px 28px rgba(200,50,50,.32)}
-
-  @media(max-width:920px){
-    .nav-links{display:none}
-    .hero-grid,.units-grid,.srv-grid,.prog-grid{grid-template-columns:1fr}
-    .gal-grid{grid-template-columns:1fr 1fr}
+  @media (max-width:960px){
+    nav{display:none}
+    .hero-grid,.units-grid{grid-template-columns:1fr}
+    .span-4,.span-5,.span-6,.span-7{grid-column:span 12}
+    .gal-grid{grid-template-columns:repeat(2, 1fr)}
+    .gallery-sec{margin:0;border-radius:32px}
+  }
+  @media (max-width:640px){
+    .pill-nav .btn-paw{padding:10px 14px;font-size:13px}
+    .hero-canvas{border-radius:28px;padding:24px 20px}
     .sticky-wa{display:block}
+    footer{padding-bottom:84px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    .marquee-track{animation:none}
+    *{transition:none !important}
   }
 </style>
 </head>
 <body>
 <header>
-  <div class="wrap nav">
-    <a href="#hero" class="brand">
+  <div class="pill-nav">
+    <a class="brand" href="#topo">
       <img src="assets/logo-clivepan.png" alt="Logo oficial Clivepan">
-      <div class="brand-info">
+      <div>
         <strong>CLIVEPAN</strong>
-        <span>Clínica Veterinária · Desde 1990</span>
+        <span>Desde 1990 · Belém &amp; Ananindeua</span>
       </div>
     </a>
-    <nav class="nav-links" aria-label="Navegação">
-      <a href="#unidades">Unidades</a>
+    <nav aria-label="Navegação principal">
       <a href="#servicos">Serviços</a>
-      <a href="#programas">Plano Pet &amp; Taxi Pet</a>
       <a href="#estrutura">Estrutura</a>
+      <a href="#unidades">Unidades</a>
     </nav>
-    <a class="btn-main" href="https://wa.me/5591987659134?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20atendimento%20na%20Clivepan." target="_blank" rel="noopener">Falar no WhatsApp</a>
+    <a class="btn-paw" href="https://wa.me/5591987659134?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20atendimento%20na%20Clivepan." target="_blank" rel="noopener">
+      Agendar no WhatsApp
+    </a>
   </div>
 </header>
 
-<main>
-  <section class="hero" id="hero">
-    <div class="wrap hero-grid">
-      <div>
-        <span class="pill" data-hero-anim>Desde 1990 · +35 anos cuidando de pets em Belém e Ananindeua</span>
-        <h1 data-hero-anim>Cuidado veterinário <em>completo e humano</em> para quem é parte da família.</h1>
-        <p class="hero-lead" data-hero-anim>Mais de 30 mil pets atendidos ao longo de três décadas. Consultas, vacinas, exames digitais, cirurgias, banho e tosa e petshop em duas unidades prontas para receber você e seu companheiro.</p>
-        <div class="hero-cta-row" data-hero-anim>
-          <a class="btn-main btn-lg" href="https://wa.me/5591987659134?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20consulta%20ou%20servi%C3%A7o%20na%20Clivepan." target="_blank" rel="noopener">Agendar atendimento no WhatsApp</a>
-          <div class="phone-stack">
-            <small>Central gratuita &amp; WhatsApp</small>
-            <strong>0800 244 1234 · (91) 98765-9134</strong>
+<main id="topo">
+  <section class="hero-outer" id="hero">
+    <div class="hero-canvas">
+      <div class="hero-blob" aria-hidden="true"></div>
+      <div class="hero-grid">
+        <div data-hero-in>
+          <span class="hero-badge">🐾 Desde 1990 · Mais de 35 anos de tradição</span>
+          <h1>Cuidado veterinário com <span>carinho de família</span> para o seu pet.</h1>
+          <p class="hero-sub">Mais de 30 mil pets atendidos em duas unidades completas (Cidade Nova e Telégrafo): consultas, vacinas, exames digitais, cirurgias, banho e tosa e petshop.</p>
+          <div class="hero-actions">
+            <a class="btn-paw btn-yellow" href="https://wa.me/5591987659134?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20consulta%20ou%20servi%C3%A7o%20na%20Clivepan." target="_blank" rel="noopener">
+              Chamar no WhatsApp · (91) 98765-9134
+            </a>
+            <span class="hero-0800">Central grátis: 0800 244 1234</span>
           </div>
         </div>
-        <div class="trust-strip" data-hero-anim>
-          <div><b>+35 anos</b><span>de tradição veterinária</span></div>
-          <div><b>+30 mil</b><span>pets já atendidos</span></div>
-          <div><b>2 unidades</b><span>Cidade Nova e Telégrafo</span></div>
-        </div>
-      </div>
 
-      <div class="hero-media" data-hero-anim>
-        <div class="photo-stage">
-          <img src="assets/clivepan-about.jpg" alt="Atendimento veterinário na Clivepan" data-parallax="-0.12">
-          <span class="badge-real">Foto oficial · Clivepan</span>
+        <div class="hero-collage" data-hero-in>
+          <div class="photo-pill photo-main">
+            <img src="assets/clivepan-about.jpg" alt="Atendimento veterinário na Clivepan">
+          </div>
+          <div class="photo-pill photo-sub-1">
+            <img src="assets/gallery-4.jpg" style="object-position:center 20%" alt="Tutor com pet na recepção da Clivepan">
+          </div>
+          <div class="photo-sub-2">
+            <strong>+30 mil</strong>
+            <span>pets cuidados ao longo de mais de 35 anos</span>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="units" id="unidades">
-    <div class="wrap units-grid">
-      <article class="unit-card" data-reveal>
-        <small>Matriz · Ananindeua</small>
-        <h3>Cidade Nova</h3>
-        <p>Travessa WE 37, nº 141 — Bairro Cidade Nova, Ananindeua/PA · CEP 67133-200</p>
-      </article>
-      <article class="unit-card" data-reveal>
-        <small>Filial · Belém</small>
-        <h3>Telégrafo</h3>
-        <p>Av. Senador Lemos, nº 1923 — Bairro Telégrafo, Belém/PA · CEP 66113-003</p>
-      </article>
+  <div class="marquee-wrap" aria-hidden="true">
+    <div class="marquee-track">
+      <span>CONSULTAS CLÍNICAS</span><span>🐾</span><span>VACINAÇÃO</span><span>🐾</span><span>RAIO X DIGITAL</span><span>🐾</span><span>ELETROCARDIOGRAMA</span><span>🐾</span><span>BANHO &amp; TOSA</span><span>🐾</span><span>PETSHOP &amp; CIRURGIAS</span><span>🐾</span><span>PLANO PET</span><span>🐾</span><span>TAXI PET</span><span>🐾</span>
+      <span>CONSULTAS CLÍNICAS</span><span>🐾</span><span>VACINAÇÃO</span><span>🐾</span><span>RAIO X DIGITAL</span><span>🐾</span><span>ELETROCARDIOGRAMA</span><span>🐾</span><span>BANHO &amp; TOSA</span><span>🐾</span><span>PETSHOP &amp; CIRURGIAS</span><span>🐾</span><span>PLANO PET</span><span>🐾</span><span>TAXI PET</span><span>🐾</span>
     </div>
-  </section>
+  </div>
 
-  <section class="pad" id="servicos">
+  <section class="sec" id="servicos">
     <div class="wrap">
-      <span class="sec-tag" data-reveal>Cuidado completo</span>
-      <h2 data-reveal>Tudo o que seu cão ou gato precisa, com diagnóstico seguro.</h2>
-      <p class="sec-desc" data-reveal>Equipe experiente, acompanhamento próximo e equipamentos de diagnóstico para atender da prevenção de rotina até cirurgias e emergências.</p>
-      <div class="srv-grid">
-        <article class="srv" data-reveal>
+      <div class="sec-head" data-reveal>
+        <span class="kicker">Tudo em um só lugar</span>
+        <h2>Saúde, diagnóstico e bem-estar para cães e gatos.</h2>
+        <p>Estrutura equipada, equipe experiente e facilidades pensadas para a rotina dos tutores.</p>
+      </div>
+
+      <div class="bento">
+        <article class="b-card b-yellow span-7" data-reveal>
+          <span class="b-tag">Economia &amp; cuidado contínuo</span>
+          <h3>Plano Pet Clivepan</h3>
+          <p>Benefícios e descontos especiais em consultas, petshop, medicamentos e cirurgias para manter o acompanhamento do seu companheiro sempre em dia.</p>
+        </article>
+        <article class="b-card b-red span-5" data-reveal>
+          <span class="b-tag">Sextas e sábados</span>
+          <h3>Taxi Pet</h3>
+          <p>Buscamos seu pet em casa, trazemos para a clínica com segurança e devolvemos cuidado e cheiroso, com condições especiais às sextas e sábados.</p>
+        </article>
+
+        <article class="b-card span-4" data-reveal>
+          <span class="b-tag">Rotina &amp; prevenção</span>
           <h3>Consultas Clínicas</h3>
           <p>Avaliação completa, diagnóstico preventivo e plano de cuidados personalizado para cães e gatos de todas as idades.</p>
         </article>
-        <article class="srv" data-reveal>
+        <article class="b-card span-4" data-reveal>
+          <span class="b-tag">Proteção</span>
           <h3>Vacinação</h3>
           <p>Aplicação segura das vacinas essenciais (V8, V10, raiva e gripe canina) com acompanhamento pós-aplicação e carteirinha atualizada.</p>
         </article>
-        <article class="srv" data-reveal>
-          <h3>Raio X Digital</h3>
-          <p>Exames de imagem com tecnologia digital para diagnóstico rápido e preciso de fraturas, articulações, tórax e abdômen.</p>
-        </article>
-        <article class="srv" data-reveal>
-          <h3>Eletrocardiograma</h3>
-          <p>Avaliação digital do ritmo e funcionamento cardíaco, essencial para check-ups, pré-operatórios e pets idosos.</p>
-        </article>
-        <article class="srv" data-reveal>
+        <article class="b-card span-4" data-reveal>
+          <span class="b-tag">Estética &amp; carinho</span>
           <h3>Banho e Tosa</h3>
           <p>Higiene completa com produtos de qualidade, corte estético, limpeza de ouvidos, corte de unhas e escovação cuidadosa.</p>
         </article>
-        <article class="srv" data-reveal>
+
+        <article class="b-card span-4" data-reveal>
+          <span class="b-tag">Diagnóstico rápido</span>
+          <h3>Raio X Digital</h3>
+          <p>Exames de imagem com tecnologia digital para avaliação precisa de fraturas, articulações, tórax e abdômen.</p>
+        </article>
+        <article class="b-card span-4" data-reveal>
+          <span class="b-tag">Cardiologia</span>
+          <h3>Eletrocardiograma</h3>
+          <p>Avaliação digital do ritmo cardíaco, essencial para check-ups, pré-operatórios e pets idosos.</p>
+        </article>
+        <article class="b-card span-4" data-reveal>
+          <span class="b-tag">Completo</span>
           <h3>Petshop &amp; Cirurgias</h3>
           <p>Ração premium, medicamentos, suplementos e acessórios no mesmo endereço, além de centro cirúrgico preparado.</p>
+        </article>
+
+        <article class="b-card b-cocoa span-12" style="grid-column:span 12" data-reveal>
+          <span class="b-tag">Para profissionais veterinários</span>
+          <h3>Programa Médico Volante</h3>
+          <p>Programa criado pela Clivepan para veterinários autônomos que precisam de espaço apropriado e equipamentos essenciais para atender seus pacientes com segurança.</p>
         </article>
       </div>
     </div>
   </section>
 
-  <section class="pad" id="programas">
+  <section class="gallery-sec" id="estrutura">
     <div class="wrap">
-      <div class="prog-band" data-reveal>
-        <span class="sec-tag">Diferenciais Clivepan</span>
-        <h2>Facilidades pensadas para a rotina de tutores e veterinários.</h2>
-        <div class="prog-grid">
-          <div class="prog">
-            <span>Economia &amp; cuidado</span>
-            <h3>Plano Pet</h3>
-            <p>Benefícios e descontos especiais em consultas, petshop, medicamentos e cirurgias para manter o cuidado do seu pet sempre em dia.</p>
-          </div>
-          <div class="prog">
-            <span>Sextas e sábados</span>
-            <h3>Taxi Pet</h3>
-            <p>Buscamos seu pet em casa, trazemos para a clínica com segurança e devolvemos cuidado e cheiroso, com condições especiais às sextas e sábados.</p>
-          </div>
-          <div class="prog">
-            <span>Para profissionais</span>
-            <h3>Médico Volante</h3>
-            <p>Programa criado pela Clivepan para veterinários autônomos que precisam de estrutura equipada e segura para atender seus pacientes.</p>
-          </div>
-        </div>
+      <div class="sec-head" data-reveal>
+        <span class="kicker" style="background:#fff">Registros oficiais</span>
+        <h2>Espaço real, acolhedor e preparado.</h2>
       </div>
-    </div>
-  </section>
-
-  <section class="pad" id="estrutura">
-    <div class="wrap">
-      <span class="sec-tag" data-reveal>Nossa estrutura</span>
-      <h2 data-reveal>Espaço real, acolhedor e preparado.</h2>
-      <p class="sec-desc" data-reveal>Registros oficiais da Clínica Veterinária Clivepan.</p>
       <div class="gal-grid">
-        <div class="gal-item" data-reveal><img src="assets/gallery-1.jpg" alt="Clivepan registro oficial 1"></div>
-        <div class="gal-item" data-reveal><img src="assets/gallery-2.jpg" alt="Clivepan registro oficial 2"></div>
-        <div class="gal-item" data-reveal><img src="assets/gallery-3.jpg" alt="Clivepan registro oficial 3"></div>
-        <div class="gal-item" data-reveal><img src="assets/gallery-4.jpg" alt="Clivepan registro oficial 4"></div>
+        <div class="gal-card" data-reveal><img src="assets/gallery-1.jpg" alt="Estrutura oficial Clivepan 1"></div>
+        <div class="gal-card" data-reveal><img src="assets/gallery-2.jpg" alt="Estrutura oficial Clivepan 2"></div>
+        <div class="gal-card" data-reveal><img src="assets/gallery-3.jpg" alt="Estrutura oficial Clivepan 3"></div>
+        <div class="gal-card" data-reveal><img src="assets/gallery-4.jpg" alt="Estrutura oficial Clivepan 4"></div>
       </div>
     </div>
   </section>
 
-  <section class="pad">
+  <section class="sec" id="unidades">
     <div class="wrap">
-      <div class="cta-box" data-reveal>
+      <div class="sec-head" data-reveal>
+        <span class="kicker">2 Unidades</span>
+        <h2>Perto de você em Ananindeua e Belém.</h2>
+      </div>
+      <div class="units-grid">
+        <article class="unit-card" data-reveal>
+          <span class="b-tag">Matriz · Ananindeua</span>
+          <h3>Unidade Cidade Nova</h3>
+          <p>Travessa WE 37, nº 141 — Bairro Cidade Nova, Ananindeua/PA · CEP 67133-200</p>
+        </article>
+        <article class="unit-card" data-reveal>
+          <span class="b-tag">Filial · Belém</span>
+          <h3>Unidade Telégrafo</h3>
+          <p>Av. Senador Lemos, nº 1923 — Bairro Telégrafo, Belém/PA · CEP 66113-003</p>
+        </article>
+      </div>
+
+      <div class="cta-banner" data-reveal>
         <div>
-          <span class="sec-tag">Atendimento rápido</span>
-          <h2>Precisa agendar consulta, exame ou banho e tosa?</h2>
-          <p>Fale direto com a nossa equipe pelo WhatsApp ou ligue grátis para o 0800 244 1234. E-mail: contato@clivepan.com.br.</p>
+          <h3>Precisa agendar consulta, exame ou banho e tosa?</h3>
+          <p>Fale direto com a equipe pelo WhatsApp, ligue grátis no 0800 244 1234 ou envie e-mail para contato@clivepan.com.br.</p>
         </div>
-        <a class="btn-main btn-lg" href="https://wa.me/5591987659134?text=Ol%C3%A1%2C%20quero%20agendar%20atendimento%20na%20Clivepan." target="_blank" rel="noopener">Chamar no WhatsApp · (91) 98765-9134</a>
+        <a class="btn-paw btn-yellow" href="https://wa.me/5591987659134?text=Ol%C3%A1%2C%20quero%20agendar%20atendimento%20na%20Clivepan." target="_blank" rel="noopener">
+          Chamar no WhatsApp · (91) 98765-9134
+        </a>
       </div>
     </div>
   </section>
@@ -278,53 +425,50 @@
 <footer>
   <div class="wrap foot-row">
     <span>Clivepan Clínica Veterinária de Pequenos Animais · Ananindeua e Belém/PA · Desde 1990</span>
-    <span class="preview-note">Prévia não oficial · Layout demonstrativo com identidade oficial</span>
+    <span>Prévia não oficial · Layout demonstrativo com identidade oficial</span>
   </div>
 </footer>
 
 <div class="sticky-wa" id="stickyWa" aria-hidden="true">
-  <a href="https://wa.me/5591987659134?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20atendimento%20na%20Clivepan." target="_blank" rel="noopener">WhatsApp Clivepan · (91) 98765-9134</a>
+  <a href="https://wa.me/5591987659134?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20atendimento%20na%20Clivepan." target="_blank" rel="noopener">
+    WhatsApp Clivepan · (91) 98765-9134
+  </a>
 </div>
+
 <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
 <script>
-(function(){
+(() => {
   const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const sticky = document.getElementById('stickyWa');
-  const hero = document.getElementById('hero');
-  if (sticky && hero && 'IntersectionObserver' in window) {
-    const io = new IntersectionObserver((entries) => {
-      const show = !entries[0].isIntersecting;
-      sticky.classList.toggle('is-visible', show);
-      sticky.setAttribute('aria-hidden', show ? 'false' : 'true');
-    }, { threshold: 0.08 });
-    io.observe(hero);
-  }
-  if (reduced || typeof gsap === 'undefined') return;
-  gsap.registerPlugin(ScrollTrigger);
-  if (typeof Lenis !== 'undefined') {
-    const lenis = new Lenis({ duration: 1.05, smoothWheel: true });
-    lenis.on('scroll', ScrollTrigger.update);
-    gsap.ticker.add((t) => lenis.raf(t * 1000));
+  if (typeof gsap !== 'undefined' && typeof ScrollTrigger !== 'undefined') gsap.registerPlugin(ScrollTrigger);
+  if (!reduced && typeof Lenis !== 'undefined') {
+    const lenis = new Lenis({ duration: 1.0, smoothWheel: true });
+    lenis.on('scroll', () => { if (typeof ScrollTrigger !== 'undefined') ScrollTrigger.update(); });
+    gsap.ticker.add(t => lenis.raf(t * 1000));
     gsap.ticker.lagSmoothing(0);
   }
-  gsap.from('[data-hero-anim]', {
-    y: 26, opacity: 0, duration: 0.85, stagger: 0.1, ease: 'power3.out', clearProps: 'transform,opacity'
-  });
-  document.querySelectorAll('[data-reveal]').forEach((el) => {
-    gsap.from(el, {
-      y: 30, opacity: 0, duration: 0.78, ease: 'power3.out', clearProps: 'transform,opacity',
-      scrollTrigger: { trigger: el, start: 'top 86%', once: true }
+  if (!reduced && typeof gsap !== 'undefined') {
+    gsap.from('[data-hero-in]', { y: 28, opacity: 0, duration: .85, stagger: .14, ease: 'back.out(1.25)' });
+    gsap.utils.toArray('[data-reveal]').forEach(el => {
+      gsap.from(el, {
+        y: 26, scale: .97, opacity: 0, duration: .7, ease: 'back.out(1.2)',
+        scrollTrigger: { trigger: el, start: 'top 88%', once: true }
+      });
     });
-  });
-  document.querySelectorAll('[data-parallax]').forEach((el) => {
-    const spd = parseFloat(el.getAttribute('data-parallax') || '0.18');
-    gsap.to(el, {
-      yPercent: spd * 100, ease: 'none',
-      scrollTrigger: { trigger: el.closest('section') || el, start: 'top bottom', end: 'bottom top', scrub: true }
-    });
-  });
+  }
+  const sticky = document.getElementById('stickyWa');
+  const hero = document.getElementById('hero');
+  if (sticky && hero) {
+    const toggleSticky = () => {
+      const passed = hero.getBoundingClientRect().bottom < 80;
+      sticky.classList.toggle('show', passed);
+      sticky.setAttribute('aria-hidden', String(!passed));
+    };
+    window.addEventListener('scroll', toggleSticky, { passive: true });
+    toggleSticky();
+  }
+  window.addEventListener('load', () => { if (typeof ScrollTrigger !== 'undefined') ScrollTrigger.refresh(); });
 })();
 </script>
 </body>
